@@ -6,13 +6,10 @@ import openai
 import os
 
 # Load environment variables if needed
-load_dotenv("C:/Users/ashvi/OneDrive/Desktop/securitycontact/app.env")
+load_dotenv()
 
-openai.api_key = os.getenv("key")
-
-openai.api_key = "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"
-  # 🔁 Replace with your Groq API key
-openai.api_base = "https://api.groq.com/openai/v1"  # ✅ Groq's base URL
+openai.api_key = os.getenv("GROQ_API_KEY")
+openai.api_base = "https://api.groq.com/openai/v1"
 
 # Load Lottie animation
 def load_lottie_url(url: str):
